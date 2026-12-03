@@ -1,0 +1,34 @@
+API-API (Application Programming Interface) is a way for two applications/systems to communicate with each other and exchange data.
+
+RestAPI-REST API (Representational State Transfer API) is a type of API that follows a set of rules 
+and uses HTTP methods (GET, POST, PUT, DELETE) to communicate between applications.
+
+FastAPI-FastAPI is a Python framework used to build APIs quickly with minimal code.
+
+HTTP Methods-
+GET = Read Data
+POST = Create Data
+PUT = Full Update
+PATCH = Partial Update
+DELETE = Remove Data
+
+Decorators-A decorator is a special syntax in Python that tells FastAPI which function should run when a specific API endpoint is called.
+
+Pydantic-Pydantic is a Python library used in FastAPI to validate and manage data.
+It checks whether the data sent by the user is in the correct format before processing it.
+✅ Required fields are present
+✅ Data types are correct
+
+Request Validation- means checking whether the data sent by the client is correct before processing it.
+
+Response Validation- means checking whether the data returned by the API matches the expected response model.
+
+Request Body-Request body contains the data sent to the backened, typically used in POST, PUT, or PATCH requests.
+
+Response Body-Response body contains the data get from the backened.
+
+Path Parameter-Path parameters are values passed in the URL path to identify a specific resource.
+
+Query Parameter-Query parameters are values passed after the ? in a URL and are used for filtering or searching data.
+
+Dependency Injection-
