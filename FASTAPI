@@ -31,7 +31,10 @@ Response Body-Response body contains the data get from the backened.
 
 Query Parameter-Query parameters are values passed after the ? in a URL and are used for filtering or searching data.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-10.Dependency Injection-
+10.Dependency Injection-Reuse shared logic
+DB Connection
+Authentication
+Logging
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 11.Asynchronous vs synchronous programming-
 In asynchronous, while one task is waiting, other tasks can run.
