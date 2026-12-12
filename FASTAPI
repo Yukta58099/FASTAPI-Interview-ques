@@ -13,6 +13,17 @@ PATCH = Partial Update
 DELETE = Remove Data
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 5.Decorators-A decorator is a special syntax in Python that tells FastAPI which function should run when a specific API endpoint is called.
+def decorator(func):
+    def wrapper():
+        print("Before addition")
+        func()
+    return wrapper
+
+@decorator
+def add():
+    print(10 + 20)
+
+add()
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 6.Pydantic-Pydantic is a Python library used in FastAPI to validate and manage data.
 It checks whether the data sent by the user is in the correct format before processing it.
@@ -31,7 +42,19 @@ Response Body-Response body contains the data get from the backened.
 
 Query Parameter-Query parameters are values passed after the ? in a URL and are used for filtering or searching data.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-10.Dependency Injection-Reuse shared logic
+10.Dependency Injection-Dependency Injection means providing the required dependency to a function from outside rather than creating it inside the function
+Reuse shared logic.FastAPI mein Depends() dependency injection implement karne ke liye use hota hai.
+
+from fastapi import FastAPI, Depends
+
+app = FastAPI()
+
+def get_name():
+    return "Yukta"
+
+@app.get("/user")
+def user(name: str = Depends(get_name)):
+    return {"name": name}
 DB Connection
 Authentication
 Logging
@@ -91,12 +114,32 @@ Token sent with every API request
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 20.RBAC(Role-Based Access Control)-RBAC is a method of controlling access based on user roles.
 Instead of giving permissions to every user individually, permissions are assigned to roles.
+Unauthorized access prevent karta hai.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 21.SSO-Single Sign-On (SSO) allows a user to log in once and access multiple applications without logging in again.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 22.Logger-A tool used to track what is happening inside an application such as record events, errors, warnings, and application activities
+It helps developers monitor applications, debug issues and track errors.
+logger config bnate h usme logger ka configuration set krte h or usme hi decide krte h ki logs me kya kya parameters chahi ae humko , 
+or uske baad hum aapne code ki files me logger .info , logger.waring , logger.exception add kr dete h )
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 23.how do you test api using postman-
+
+24.Dostrings-Docstrings in Python are simple descriptions written inside a function, class, or module to explain what it does.They help other developers understand the code.
+
+25Exception Handling-Exception handling is used to handle runtime errors so that the program does not stop unexpectedly. In Python, we use try, except and finally blocks
+try:
+    a = 10
+    b = 0
+
+    result = a / b
+    print(result)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+finally:
+    print("Program completed")
 
 
 
